@@ -3,3 +3,23 @@
     padding: 0;
     box-sizing:border-box;
 }
+
+body {
+    color:rgb(0, 0, 0);
+    background-image: url('/public/images/brackground1.jpeg');
+}
+
+.navbar {
+    background-color:rgba(0, 0, 0, 0.13);
+}
+
+.navbar-logo {
+    height: 80px;
+    width: auto;
+    object-fit: contain;
+}
+
+.carousel {
+    width: 55%;
+    padding: 60px;
+}
